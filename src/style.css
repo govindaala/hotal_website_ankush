@@ -130,3 +130,11 @@ footer>div a:hover{color:#e8c477}
 @media(max-width:560px){
  .floatwa{right:13px;bottom:14px;min-height:58px;min-width:190px;padding:15px 20px;font-size:14px}
 }
+
+/* Larger, clearer floating WhatsApp action */
+.floatwa{position:fixed;right:22px;bottom:22px;z-index:1000;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 23px;border-radius:999px;background:#20c768;color:#fff!important;font-size:15px;font-weight:700;letter-spacing:.1px;box-shadow:0 10px 30px #092d1d45;border:2px solid #ffffffb8;transition:transform .2s ease,box-shadow .2s ease}
+.floatwa:hover{transform:translateY(-3px) scale(1.025);box-shadow:0 14px 34px #092d1d55}
+.floatwa svg{flex:0 0 auto}
+.contact-wa{display:inline-flex!important;align-items:center;gap:9px;padding:13px 20px;border-radius:30px;background:#20c768;color:#fff!important;font-weight:700;box-shadow:0 6px 18px #092d1d20}
+.contact-wa:hover{background:#159e50}
+@media(max-width:600px){.floatwa{right:14px;bottom:15px;min-height:56px;padding:0 19px;font-size:14px}.contact-wa{padding:12px 16px}}
