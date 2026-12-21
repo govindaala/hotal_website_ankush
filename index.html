@@ -1,1 +1,48 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#202e25"/><meta name="description" content="Hotel Tulsi, Garoth — a warm welcome, comfortable stays and memorable dining."/><title>Hotel Tulsi | Garoth</title></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#202e25" />
+    <meta name="description" content="Hotel Tulsi, Garoth — a warm welcome, comfortable stays and memorable dining." />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Hotel Tulsi | Garoth</title>
+    <script>
+      (function () {
+        var key = "hotel-tulsi-asset-recovery";
+        function recover() {
+          try {
+            if (sessionStorage.getItem(key)) return;
+            sessionStorage.setItem(key, "1");
+            var url = new URL(window.location.href);
+            url.searchParams.set("refresh", Date.now().toString());
+            window.location.replace(url.toString());
+          } catch (_) {}
+        }
+        window.addEventListener("error", function (event) {
+          var target = event.target;
+          if (target && (target.tagName === "SCRIPT" || target.tagName === "LINK")) recover();
+        }, true);
+        window.addEventListener("unhandledrejection", function (event) {
+          if (/loading chunk|dynamically imported module|fetch.*module/i.test(String(event.reason || ""))) recover();
+        });
+        window.addEventListener("load", function () {
+          try {
+            sessionStorage.removeItem(key);
+            var url = new URL(window.location.href);
+            if (url.searchParams.has("refresh")) {
+              url.searchParams.delete("refresh");
+              window.history.replaceState({}, "", url.toString());
+            }
+          } catch (_) {}
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
