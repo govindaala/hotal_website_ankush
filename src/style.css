@@ -109,3 +109,24 @@ footer>div a:hover{color:#e8c477}
 .menu-item strong{font-size:12px;color:#a96f32;white-space:nowrap}
 .menu-note{font-size:11px;color:#66776c;margin:24px 0 0;text-align:center}
 @media(max-width:700px){.menu-grid{grid-template-columns:1fr}.menu-category{padding:19px}.menu-tabs{gap:7px}.menu-tabs button{padding:9px 12px}}
+
+/* Larger, high-visibility WhatsApp contact actions */
+.floatwa{
+ min-height:58px;min-width:190px;padding:16px 23px;gap:11px;
+ display:inline-flex;align-items:center;justify-content:center;
+ font-size:14px;font-weight:700;letter-spacing:.1px;
+ border:2px solid #ffffffd9;box-shadow:0 10px 28px #075b3b55;
+}
+.floatwa svg{flex:0 0 auto}
+.floatwa span{white-space:nowrap}
+.floatwa:hover{transform:translateY(-4px) scale(1.035)}
+.contact-wa{
+ display:inline-flex!important;align-items:center;gap:9px!important;
+ padding:12px 17px;border:0!important;border-radius:28px;
+ color:white!important;background:#218653;box-shadow:0 6px 18px #1764442b;
+ font-weight:700;font-size:12px!important;
+}
+.contact-wa:hover{background:#176b43;color:#fff!important;transform:translateY(-2px)}
+@media(max-width:560px){
+ .floatwa{right:13px;bottom:14px;min-height:58px;min-width:190px;padding:15px 20px;font-size:14px}
+}
