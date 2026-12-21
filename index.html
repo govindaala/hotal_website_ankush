@@ -30,11 +30,13 @@
         });
         window.addEventListener("load", function () {
           try {
-            sessionStorage.removeItem(key);
-            var url = new URL(window.location.href);
-            if (url.searchParams.has("refresh")) {
-              url.searchParams.delete("refresh");
-              window.history.replaceState({}, "", url.toString());
+            if (document.getElementById("root")?.childElementCount) {
+              sessionStorage.removeItem(key);
+              var url = new URL(window.location.href);
+              if (url.searchParams.has("refresh")) {
+                url.searchParams.delete("refresh");
+                window.history.replaceState({}, "", url.toString());
+              }
             }
           } catch (_) {}
         });
