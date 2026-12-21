@@ -92,3 +92,20 @@ footer>div a:hover{color:#e8c477}
 @keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(max-width:850px){.hero{min-height:590px}.intro{background:linear-gradient(145deg,#e2eee6,#f8e8d9)}.facilities span{padding:18px 8px}}
+
+/* Complete bilingual restaurant menu */
+.fullmenu{background:linear-gradient(135deg,#f9f5eb,#e5eee8 55%,#f7e8d9)}
+.menu-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:30px 0 34px}
+.menu-tabs button{border:1px solid #c9d5c9;background:#ffffffc9;color:#264b40;padding:10px 15px;border-radius:24px;font-size:11px;cursor:pointer}
+.menu-tabs button:hover,.menu-tabs button.active{background:#d6a84f;border-color:#d6a84f;color:#1d342c;box-shadow:0 5px 15px #a9782d22}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.menu-category{background:#fffdf8;color:#253a32;border:1px solid #e8dfcf;border-radius:6px;padding:22px 24px;box-shadow:0 12px 28px #203b3010;break-inside:avoid}
+.menu-category h3{font:24px 'Playfair Display';color:#285344;border-bottom:1px solid #d6b56f;padding-bottom:12px;margin:0 0 8px}
+.menu-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px dashed #e7e0d5}
+.menu-item:last-child{border-bottom:0}
+.menu-item span{display:flex;flex-direction:column;gap:3px;min-width:0}
+.menu-item b{font-size:12px;color:#263c33;font-weight:600}
+.menu-item small{font-size:11px;color:#7a8278}
+.menu-item strong{font-size:12px;color:#a96f32;white-space:nowrap}
+.menu-note{font-size:11px;color:#66776c;margin:24px 0 0;text-align:center}
+@media(max-width:700px){.menu-grid{grid-template-columns:1fr}.menu-category{padding:19px}.menu-tabs{gap:7px}.menu-tabs button{padding:9px 12px}}
