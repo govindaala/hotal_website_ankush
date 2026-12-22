@@ -1,146 +1,127 @@
-/* Hotel Tulsi — premium editorial refresh */
-:root{
-  --green:#173b32;--gold:#c5a36a;--ink:#202923;--paper:#f7f4ed;--muted:#74786f;
-  --coral:#b56f55;
-}
-html{scroll-padding-top:88px}
-body{background:var(--paper);color:var(--ink);font-feature-settings:"kern"}
-header{height:88px;padding-inline:7%;background:rgba(250,248,242,.96);backdrop-filter:blur(14px);border-bottom:1px solid #d8d0c2}
-.logo{font-size:17px;letter-spacing:2px;color:#1b382f}
-.logo small{font-size:8px;letter-spacing:2.4px}
-.monogram{width:46px;height:46px;border-color:var(--gold);color:#a47c42;background:#fffdf8}
-nav{gap:34px;font-size:12px;font-weight:600;color:#425047}
-nav a{position:relative;padding:10px 0}
-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--gold);transition:right .25s}
-nav a:hover:after{right:0}
-.gold{background:var(--gold);color:#1c2b24;padding:15px 23px;letter-spacing:.35px;border-radius:2px;transition:transform .25s,background .25s,box-shadow .25s}
-.gold:hover{background:#d7b77e;transform:translateY(-2px);box-shadow:0 9px 24px #1d342c22}
-.hero{min-height:min(760px,calc(100vh - 88px));padding:90px 10%;position:relative;background-position:center 48%;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,28,23,.83) 0%,rgba(12,28,23,.52) 42%,rgba(12,28,23,.08) 100%);z-index:-1}
-.hero>div{max-width:650px;animation:tulsiRise .8s ease both}
-.hero small{color:#e4c58e;letter-spacing:3px}
-.hero h1{font-size:clamp(64px,8.2vw,112px);line-height:.99;letter-spacing:-2px;margin:26px 0 25px;text-wrap:balance}
-.hero p{font-size:15px;line-height:2;max-width:470px;color:#f1eee6}
-.hero .gold{min-width:185px}
-.hero label{margin-top:82px;color:#e9e2d4;letter-spacing:.5px}
-.intro{padding:88px 10%;grid-template-columns:1.1fr 1fr auto;gap:5%;background:#eee9df;border-bottom:1px solid #e1d9cb}
-.intro h2,.sectiontitle h2,.about h2,.facilities h2,.gallery h2,.contact h2{letter-spacing:-.7px}
-.intro h2{font-size:clamp(39px,4.4vw,58px)}
-.intro p{font-size:14px;line-height:2;color:#646b62}
-.section{padding:112px 10%}
-.sectiontitle{margin-bottom:48px}
-.sectiontitle h2{font-size:clamp(42px,4.7vw,61px)}
-.sectiontitle>p{font-size:13px;line-height:2}
-.cards{gap:28px}
-.room{background:#fff;border:1px solid #e8e1d5;box-shadow:0 16px 45px #26372d0b;transition:transform .35s,box-shadow .35s}
-.room:hover{transform:translateY(-7px);box-shadow:0 24px 55px #26372d18}
-.room>img{height:340px;display:block;transition:transform .6s}
-.room>div{padding:30px 32px 34px}
-.room h3{font-size:30px;color:#213e33}
-.room p{font-size:13px;line-height:1.9}
-.room a{color:#876536;font-weight:700}
-.about{background:#e8e4d9;grid-template-columns:1.12fr .88fr}
-.about>img{min-height:590px;max-height:700px}
-.about>div{padding:80px 12%}
-.about h2{font-size:clamp(39px,4.2vw,56px);line-height:1.15}
-.about p{font-size:14px;line-height:2}
-.dining{padding:112px 10%;background:#173b32;position:relative}
-.dining:before{content:"TULSI  ·  PURE VEGETARIAN";position:absolute;right:10%;top:42px;color:#ffffff18;font-size:10px;letter-spacing:4px}
-.dining .sectiontitle h2{color:#fff}
-.dining .sectiontitle>p{color:#d1d8ce}
-.menu-tabs{gap:10px;margin:34px 0 38px}
-.menu-tabs button{background:#ffffff0d;border:1px solid #ffffff35;color:#f5f0e6;border-radius:2px;padding:11px 16px;transition:all .2s}
-.menu-tabs button:hover,.menu-tabs button.active{background:var(--gold);border-color:var(--gold);color:#1b3028;box-shadow:none}
-.menu-grid{gap:20px}
-.menu-category{background:#f9f6ef;border:0;border-radius:2px;padding:26px 28px;box-shadow:0 15px 36px #061b1530}
-.menu-category h3{font-size:26px;color:#24483b;border-bottom:1px solid #d2b276}
-.menu-item{padding:11px 0;border-bottom:1px solid #eae4d9}
-.menu-item b{font-size:12px}
-.menu-item strong{font-size:13px;color:#986e35}
-.menu-note{color:#d9dfd7}
-.facilities{padding:112px 10%;background:#f1ede4}
-.facilities h2{font-size:clamp(42px,4.8vw,62px)}
-.facilities>div{gap:18px}
-.facilities span{background:#faf8f2;border:1px solid #e7dfd1;padding:26px 14px;min-height:145px;justify-content:center;font-weight:600;color:#35493e;transition:transform .25s,box-shadow .25s}
-.facilities span:hover{transform:translateY(-5px);box-shadow:0 14px 32px #1b382f12}
-.facilities svg{background:#e9e0cf;color:#8f7042;border:0;width:54px;height:54px}
-.gallery{background:#f8f5ee;padding-top:100px}
-.gallery>div{height:350px;gap:18px}
-.gallery img{border-radius:2px;box-shadow:0 14px 38px #26372d17}
-.booking{padding:110px 10%;background:radial-gradient(ellipse at 15% 15%,#315e4e 0,#1b4035 42%,#142e28 100%)}
-.booking h2{font-size:clamp(54px,6vw,76px)}
-.booking>div>p{font-size:14px;line-height:2}
-.booking form{padding:38px;border-radius:2px;border-top:3px solid var(--gold);box-shadow:0 24px 65px #061b1540}
-.booking form h3{font-size:30px}
-.fields{gap:19px}
-.fields input,.fields select,.fields textarea{padding:13px 14px;background:#fff;border:1px solid #ded8cb;border-radius:2px}
-.booking form>.gold{width:100%;margin-top:22px}
-.contact{padding:100px 10%;background:#eae6dc;gap:8%;align-items:center}
-.contact h2{font-size:clamp(48px,5vw,68px)}
-.contact p{font-size:14px;line-height:2}
-.contact iframe{min-height:390px;border:0}
-.links{gap:15px}
-.links a{font-size:12px}
-.contact-wa{border-radius:2px!important;background:#1f8157!important}
-footer{padding:60px 10% 34px;background:#122c26}
-footer>div{gap:28px}
-.floatwa{background:#1f9b60!important;min-height:60px;padding:0 24px!important;border-radius:40px!important;box-shadow:0 12px 32px #092d1d55!important}
-.floatwa:hover{transform:translateY(-4px) scale(1.025)}
-@keyframes tulsiRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:900px){
- .intro{grid-template-columns:1fr 1fr}.intro>a{grid-column:2}
- .about>div{padding:55px 9%}
- .gallery>div{height:280px}
-}
+/* Hotel Tulsi redesign — Indian highway family restaurant, Bansiwala-inspired mood (original layout) */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+:root{--green:#254638;--deep:#172f27;--maroon:#762c27;--gold:#d6a64b;--cream:#fff8e9;--paper:#f7edda;--ink:#2a3029;--muted:#766f63;--orange:#c85d32}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'DM Sans','Noto Sans Devanagari',sans-serif;background:var(--cream);color:var(--ink)}
+header{height:82px;padding:0 6%;background:#fffaf0;border-bottom:1px solid #ead9b8;box-shadow:0 4px 20px #4a2c1710}
+.logo{color:var(--maroon);font-family:'Playfair Display',serif;font-weight:800;letter-spacing:1.4px}
+.logo small{color:#88755b}
+.monogram{background:var(--maroon);color:#ffe6ad;border:2px solid var(--gold);box-shadow:0 4px 15px #762c2725}
+nav{gap:26px;color:#51463b;font-size:12px;font-weight:700}
+nav a:hover{color:var(--maroon)}
+nav a:after{background:var(--gold)}
+.gold{background:linear-gradient(135deg,#e9bd5e,#ca8c2e);color:#392419;border-radius:4px;box-shadow:0 7px 18px #8e561c2b;font-weight:800}
+.gold:hover{background:linear-gradient(135deg,#f1ca76,#d99a38);transform:translateY(-2px)}
+.hero{min-height:650px;padding:85px 9%;background-position:center 52%;position:relative;isolation:isolate}
+.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#241711e8 0%,#382016bb 48%,#38201642 100%)}
+.hero>div{max-width:680px}
+.hero small{color:#f1ca78;font-weight:800;letter-spacing:2.1px}
+.hero h1{font-family:'Noto Sans Devanagari','DM Sans',sans-serif;font-size:clamp(46px,7.3vw,88px);line-height:1.2;letter-spacing:-1.5px;font-weight:800;color:#fff7e8;margin:22px 0}
+.hero p{font-family:'Noto Sans Devanagari',sans-serif;font-size:16px;line-height:2;color:#fff0dc;max-width:570px}
+.hero label{font-family:'Noto Sans Devanagari',sans-serif;color:#f6dba9;margin-top:70px}
+.intro{padding:66px 9%;background:linear-gradient(110deg,#f5e6c9,#fff8e9 60%,#f2dfc0);grid-template-columns:1.1fr 1fr auto;gap:4%}
+.intro small,.sectiontitle small,.about small,.facilities>small,.gallery>small,.booking>div>small,.contact small{font-weight:800;color:#a44b2d;letter-spacing:2px}
+.intro h2,.sectiontitle h2,.about h2,.facilities h2,.gallery h2,.contact h2{font-family:'Noto Sans Devanagari','Playfair Display',sans-serif;font-weight:800;color:#542b22;line-height:1.35}
+.intro h2{font-size:clamp(34px,4vw,52px)}
+.intro p,.sectiontitle>p,.about p,.contact p{font-family:'Noto Sans Devanagari',sans-serif;color:#716658;line-height:2;font-size:14px}
+.intro>a,.about>a{color:var(--maroon);font-weight:800;border-color:var(--gold)}
+.section{padding:94px 9%;background:#fffaf0}
+.sectiontitle{margin-bottom:38px}
+.sectiontitle h2{font-size:clamp(35px,4.4vw,55px)}
+.sectiontitle h2 i,.gallery h2 i,.facilities h2 i,.contact h2 i{color:#c15d34}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.room{border-radius:7px;overflow:hidden;background:white;border:1px solid #eddfc7;box-shadow:0 12px 30px #5b351410}
+.room>img{height:310px;object-fit:cover}
+.room>div{padding:25px 28px;background:#fffdf8}
+.room h3{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;color:#593027}
+.room p{font-family:'Noto Sans Devanagari',sans-serif;font-size:13px;line-height:1.9}
+.room b{color:#a84b2b;font-size:14px}
+.room a{color:#9e4529;font-weight:800}
+.room:hover{transform:translateY(-5px);box-shadow:0 18px 36px #5b351420}
+.about{background:linear-gradient(120deg,#f4e5ca,#f9f1e3);grid-template-columns:1fr 1fr}
+.about>img{min-height:520px;object-fit:cover}
+.about>div{padding:65px 10%}
+.about h2{font-size:clamp(35px,4vw,51px)}
+.dining{padding:94px 9%;background:linear-gradient(135deg,#612721,#3f211e 65%,#2d241e);color:#fffaf0}
+.dining:before{content:'शुद्ध शाकाहारी भोजन';color:#ffffff18;letter-spacing:5px}
+.dining .sectiontitle h2{color:#fff8e9}
+.dining .sectiontitle h2 i{color:#f0c46c}
+.dining .sectiontitle>p{color:#f0dfc5}
+.menu-tabs{gap:9px;margin:28px 0 32px}
+.menu-tabs button{border:1px solid #e8c88b66;background:#ffffff12;color:#fff4df;border-radius:24px;padding:10px 16px;font-family:'Noto Sans Devanagari',sans-serif;font-size:12px;font-weight:700}
+.menu-tabs button.active,.menu-tabs button:hover{background:#e4b85d;color:#3a241a;border-color:#e4b85d}
+.menu-grid{gap:17px}
+.menu-category{background:#fff9ec;border:1px solid #e8d5b4;border-radius:7px;padding:22px 24px;box-shadow:0 10px 28px #160a0833}
+.menu-category h3{font-family:'Noto Sans Devanagari','Playfair Display',sans-serif;font-size:23px;color:#702e26;border-color:#d9ad5b}
+.menu-item{padding:10px 0;border-color:#eee2ce}
+.menu-item b{font-family:'Noto Sans Devanagari',sans-serif;color:#40342b;font-size:12px}
+.menu-item small{font-family:'Noto Sans Devanagari',sans-serif;color:#827565}
+.menu-item strong{color:#a64c2d}
+.menu-note{font-family:'Noto Sans Devanagari',sans-serif;color:#f4dfc3;line-height:1.8}
+.fssai-note{color:#e8c87e}
+.counter-section{padding:78px 9%;background:linear-gradient(120deg,#f7e8ce,#fff9ec 55%,#f3dfc5)}
+.counter-heading h2{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;color:#5d2d24}
+.counter-heading h2 i{color:#c15d34}
+.counter-heading p{font-family:'Noto Sans Devanagari',sans-serif}
+.counter-cards article{border:1px solid #ecd9b8;border-radius:7px;background:#fffdf8;box-shadow:0 12px 30px #673a1710}
+.counter-cards article svg{color:#a64a2c}
+.counter-cards h3{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;color:#662d25}
+.counter-cards p{font-family:'Noto Sans Devanagari',sans-serif}
+.facilities{padding:90px 9%;background:linear-gradient(120deg,#f6ecd9,#e8eee4)}
+.facilities h2{font-size:clamp(35px,4.4vw,54px)}
+.facilities>div{gap:16px}
+.facilities span{background:#fffaf0;border:1px solid #e9d9bc;border-radius:7px;box-shadow:0 8px 22px #50311a0b;color:#57352a;font-family:'Noto Sans Devanagari',sans-serif;font-weight:700}
+.facilities svg{background:#f4e0bd;color:#9d482c}
+.gallery{padding:85px 9%;background:#fffaf0}
+.gallery h2{font-size:clamp(35px,4.3vw,53px)}
+.gallery>div{gap:15px;height:340px}
+.gallery img{border-radius:6px;box-shadow:0 10px 28px #3e24151c}
+.booking{padding:92px 9%;background:linear-gradient(125deg,#562720,#2e3f32);gap:8%}
+.booking h2{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;font-size:clamp(44px,5vw,66px);line-height:1.3}
+.booking>div>p{font-family:'Noto Sans Devanagari',sans-serif;line-height:2}
+.booking form{border-radius:8px;border-top:4px solid var(--gold);box-shadow:0 20px 55px #1b100d55}
+.booking form h3{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;color:#612d24}
+.fields label{font-family:'Noto Sans Devanagari',sans-serif;font-weight:600}
+.fields input,.fields select,.fields textarea{border-radius:4px}
+.booking-rate{font-family:'Noto Sans Devanagari',sans-serif;color:#f1cf84!important}
+.contact{padding:88px 9%;background:linear-gradient(115deg,#f3e3c7,#e8eee4)}
+.contact h2{font-size:clamp(45px,5vw,65px)}
+.contact iframe{border:4px solid #fff9ec;border-radius:7px;box-shadow:0 12px 30px #3e24151b}
+.links a{font-family:'Noto Sans Devanagari',sans-serif}
+.contact-wa{background:#218653!important;color:white!important}
+footer{background:#241b18;padding:52px 9% 30px}
+footer .logo{color:#fff0d7}
+footer p,footer>div,footer>small{font-family:'Noto Sans Devanagari',sans-serif}
+footer>div a:hover{color:#edc56f}
+.floatwa{background:#18834f!important;border-radius:40px!important;min-height:58px;padding:0 22px!important;box-shadow:0 9px 25px #143a2855!important}
+.floatwa span{font-family:'Noto Sans Devanagari',sans-serif}
+.message{font-family:'Noto Sans Devanagari',sans-serif}
+@media(max-width:900px){.intro{grid-template-columns:1fr 1fr}.intro>a{grid-column:2}.about>div{padding:48px 8%}.gallery>div{height:280px}}
 @media(max-width:700px){
  header{height:74px;padding-inline:5%}
- .hero{min-height:650px;padding:76px 7%;background-position:58% center}
- .hero:before{background:linear-gradient(90deg,#10251fe8,#10251f83 75%,#10251f50)}
- .hero h1{font-size:clamp(57px,15vw,82px);letter-spacing:-1.2px}
+ .hero{min-height:590px;padding:68px 7%;background-position:57% center}
+ .hero:before{background:linear-gradient(90deg,#241711ed,#382016a8 75%,#38201665)}
+ .hero h1{font-size:clamp(43px,12vw,66px);line-height:1.3}
  .hero p{font-size:14px}
- .hero label{margin-top:65px}
- .intro{padding:65px 7%;grid-template-columns:1fr;gap:14px}
- .intro>a{grid-column:auto;justify-self:start;margin-top:8px}
- .section,.dining,.facilities,.booking,.contact{padding:76px 7%}
- .sectiontitle{display:block}.sectiontitle>p{margin-top:16px}
- .cards{grid-template-columns:1fr;gap:20px}
- .room>img{height:260px}
- .room>div{padding:24px}
- .about{grid-template-columns:1fr}
- .about>img{min-height:280px;height:300px}
- .about>div{padding:55px 7% 65px}
- .about h2{font-size:40px}
+ .intro{grid-template-columns:1fr;padding:52px 7%;gap:10px}
+ .intro>a{grid-column:auto}
+ .section,.dining,.counter-section,.facilities,.gallery,.booking,.contact{padding:65px 7%}
+ .sectiontitle{display:block}.sectiontitle>p{margin-top:14px}
+ .cards{grid-template-columns:1fr}
+ .room>img{height:245px}
+ .about{grid-template-columns:1fr}.about>img{height:280px;min-height:280px}.about>div{padding:45px 7%}
  .menu-grid{grid-template-columns:1fr}
- .menu-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:9px;scrollbar-width:thin}
+ .menu-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
  .menu-tabs button{white-space:nowrap;flex:0 0 auto}
  .facilities>div{grid-template-columns:1fr 1fr;gap:10px}
- .facilities span{min-height:125px;font-size:11px}
- .gallery>div{height:auto;grid-template-columns:1fr 1fr;gap:10px}
- .gallery img{height:180px}
- .gallery img:first-child{grid-column:1/-1;height:230px}
- .booking{grid-template-columns:1fr;gap:35px}
- .booking form{padding:24px 20px}
- .fields{gap:13px}
- .contact{grid-template-columns:1fr}
- .contact iframe{min-height:300px;margin-top:28px}
- footer{padding:48px 7% 30px}
- .floatwa{right:13px!important;bottom:14px!important;min-height:55px!important;padding:0 18px!important;font-size:13px!important}
+ .facilities span{min-height:120px;padding:18px 8px;font-size:11px}
+ .gallery>div{height:auto;grid-template-columns:1fr 1fr}
+ .gallery img{height:170px}.gallery img:first-child{grid-column:1/-1;height:220px}
+ .booking{grid-template-columns:1fr;gap:28px}
+ .booking form{padding:23px 18px}
+ .fields{grid-template-columns:1fr}.fields label{grid-column:1}
+ .contact{grid-template-columns:1fr}.contact iframe{min-height:280px;margin-top:22px}
+ footer{padding:42px 7% 28px}
+ .floatwa{right:12px!important;bottom:13px!important;min-height:54px!important;padding:0 17px!important;font-size:13px!important}
 }
-@media(max-width:390px){.fields{grid-template-columns:1fr}.fields label{grid-column:1}.hero h1{font-size:55px}}
-@media(prefers-reduced-motion:reduce){.hero>div{animation:none}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-
-/* Hotel Tulsi: breakfast and separate fast counter */
-.counter-section{padding:82px 10%;background:linear-gradient(130deg,#edf3ec,#f8eadb);color:#203b32}
-.counter-heading{max-width:680px;margin:0 auto 34px;text-align:center}
-.counter-heading>small{font-size:10px;letter-spacing:2px;color:#9a7841}
-.counter-heading h2{font:clamp(34px,5vw,52px)/1.15 'Playfair Display';margin:14px 0;color:#24483e}
-.counter-heading h2 i{color:#c87559}
-.counter-heading p{font-size:13px;color:#68766f;line-height:1.8}
-.counter-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:980px;margin:auto}
-.counter-cards article{background:#fffdf8;border:1px solid #e7dfd0;border-radius:7px;padding:30px;box-shadow:0 12px 32px #203b3010}
-.counter-cards article svg{color:#b77c35}
-.counter-cards h3{font:25px 'Playfair Display';color:#285344;margin:16px 0 8px}
-.counter-cards p{font-size:13px;line-height:1.8;color:#68766f;margin:0}
-.fssai-note{display:inline-flex;align-items:center;gap:6px;margin-left:8px;color:#28684b;font-weight:700}
-.booking-rate{font-size:13px;color:#e8c477;margin-top:18px}
-@media(max-width:650px){.counter-section{padding:65px 7%}.counter-cards{grid-template-columns:1fr}.counter-cards article{padding:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
