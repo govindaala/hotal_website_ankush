@@ -125,3 +125,18 @@ footer>div a:hover{color:#edc56f}
  .floatwa{right:12px!important;bottom:13px!important;min-height:54px!important;padding:0 17px!important;font-size:13px!important}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Make dining the primary offering before accommodation */
+#root{display:flex;flex-direction:column}
+#root>header{order:0}
+#root>.hero{order:1}
+#root>.intro{order:2}
+#root>#dining{order:3}
+#root>#quick-bites{order:4}
+#root>#stay{order:5}
+#root>#about{order:6}
+#root>.facilities{order:7}
+#root>#gallery{order:8}
+#root>#book{order:9}
+#root>#contact{order:10}
+#root>footer{order:11}
