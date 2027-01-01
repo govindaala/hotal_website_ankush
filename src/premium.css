@@ -140,3 +140,32 @@ footer>div a:hover{color:#edc56f}
 #root>#book{order:9}
 #root>#contact{order:10}
 #root>footer{order:11}
+
+/* Dedicated restaurant menu page and compact homepage menu entry */
+.menu-teaser{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:76px;padding-bottom:76px}
+.menu-teaser>div:first-child{max-width:650px}
+.menu-teaser h2{font:800 clamp(36px,4.5vw,58px)/1.25 'Noto Sans Devanagari',sans-serif;color:#fff8e9;margin:15px 0}
+.menu-teaser h2 i{color:#f0c46c}
+.menu-teaser p{font-family:'Noto Sans Devanagari',sans-serif;color:#f0dfc5;line-height:1.9;max-width:540px}
+.menu-open-button{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:17px 25px;font-size:15px}
+.menu-teaser-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-width:230px;min-height:190px;border:1px solid #e8c87e66;border-radius:12px;color:#f0c46c;background:#ffffff0b}
+.menu-teaser-mark span{font-size:12px;color:#f7e7c9;font-weight:700;letter-spacing:.4px}
+.standalone-menu{min-height:70vh;background:#fff8e9}
+.standalone-menu-head{text-align:center;padding:74px 7% 62px;background:linear-gradient(125deg,#e8eee4,#f7e8d9)}
+.standalone-menu-head>small{font-weight:800;letter-spacing:2px;color:#a44b2d}
+.standalone-menu-head h1{font:800 clamp(48px,7vw,78px)/1.15 'Noto Sans Devanagari',sans-serif;color:#542b22;margin:18px 0}
+.standalone-menu-head p{font-family:'Noto Sans Devanagari',sans-serif;color:#716658;margin:0 0 25px}
+.standalone-menu-head .gold{display:inline-flex;padding:13px 20px}
+.standalone-menu .dining{background:linear-gradient(135deg,#f9f5eb,#e5eee8 55%,#f7e8d9);color:#2a3029}
+.standalone-menu .dining .sectiontitle h2{color:#542b22}
+.standalone-menu .dining .sectiontitle h2 i{color:#c15d34}
+.standalone-menu .dining .sectiontitle>p{color:#716658}
+.standalone-menu .menu-tabs button{border-color:#c9d5c9;background:#ffffffc9;color:#264b40}
+.standalone-menu .menu-tabs button.active,.standalone-menu .menu-tabs button:hover{background:#d6a84f;color:#1d342c}
+.standalone-menu .menu-note{color:#66776c}
+.standalone-menu .fssai-note{color:#8b612e}
+.menu-contact-cta{text-align:center;padding:55px 7%;background:#e9eee5}
+.menu-contact-cta h2{font:800 clamp(28px,4vw,42px) 'Noto Sans Devanagari',sans-serif;color:#542b22}
+.menu-contact-cta p{color:#716658;font-family:'Noto Sans Devanagari',sans-serif;margin:12px 0 24px}
+.menu-contact-cta .gold{display:inline-flex;padding:14px 22px}
+@media(max-width:700px){.menu-teaser{display:block;padding-top:58px;padding-bottom:58px}.menu-teaser-mark{display:none}.menu-open-button{width:100%;justify-content:center}.standalone-menu-head{padding:55px 7% 45px}.standalone-menu .dining{padding-top:52px;padding-bottom:52px}}
