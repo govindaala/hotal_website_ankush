@@ -226,7 +226,7 @@ footer>div a:hover{color:#edc56f}
 .photo-upload-box h2{font-size:20px;color:#542b22;margin:0 0 6px}
 .photo-upload-box p{font-size:13px;color:#857969;line-height:1.6;margin:0}
 .photo-upload-button{display:inline-flex;align-items:center;gap:9px;padding:14px 19px;white-space:nowrap;cursor:pointer}
-.photo-card-actions input{display:none}
+.photo-card-actions .outline{position:relative;overflow:hidden;cursor:pointer}.photo-card-actions input{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;opacity:0!important;font-size:100px!important;cursor:pointer!important;margin:0!important;padding:0!important;border:0!important;z-index:2!important}
 .photo-admin-message{margin:18px 0;padding:13px 17px;background:#e7f1e8;color:#315b3c;border-radius:9px;font-size:14px}
 .photo-admin-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
 .photo-admin-card{overflow:hidden;background:#fff;border:1px solid #e6dac8;border-radius:13px;box-shadow:0 8px 22px #4b34150b}
@@ -247,4 +247,4 @@ footer>div a:hover{color:#edc56f}
 
 /* Keep a real native file input over the visible upload label so mobile browsers receive the tap directly. */
 .photo-upload-label{position:relative;overflow:hidden;cursor:pointer}
-.photo-file-picker{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;opacity:0!important;cursor:pointer!important;margin:0!important;padding:0!important;border:0!important;z-index:2!important}
+.photo-file-picker{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;opacity:0!important;font-size:100px!important;cursor:pointer!important;pointer-events:auto!important;margin:0!important;padding:0!important;border:0!important;z-index:5!important;appearance:none!important;-webkit-appearance:none!important}
