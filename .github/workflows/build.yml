@@ -25,6 +25,7 @@ jobs:
         with:
           node-version: 20
       - name: Extract PDF photos and upload to Supabase
+        if: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY != '' }}
         env:
           SUPABASE_URL: https://bshimosjhoayenlhsyfc.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
