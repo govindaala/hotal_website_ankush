@@ -204,3 +204,43 @@ footer>div a:hover{color:#edc56f}
 .no-reviews h3{color:#542b22}
 .no-reviews p{color:#766d60}
 @media(max-width:760px){.reviews-section{padding:62px 6%}.reviews-layout{grid-template-columns:1fr}.review-form,.review-card{padding:20px}.review-card-top{align-items:flex-start;flex-direction:column;gap:4px}}
+
+/* Open Hotel Tulsi photo admin panel */
+.photo-admin{min-height:100vh;background:#f5f0e6;color:#302b25;font-family:'Noto Sans Devanagari',sans-serif}
+.photo-admin>header{position:sticky;top:0;z-index:10;height:auto;min-height:76px;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;background:#263a32;border-bottom:1px solid #ffffff22}
+.photo-admin>header .logo{color:#fff4df;display:flex;align-items:center;gap:12px}
+.photo-admin>header .logo small{display:block;font-size:10px;letter-spacing:1.5px;color:#e2c78e}
+.photo-admin>header .gold{padding:12px 18px;text-decoration:none}
+.photo-admin>main{max-width:1180px;margin:auto;padding:48px 5% 80px}
+.photo-admin-intro{text-align:center;max-width:740px;margin:0 auto 32px}
+.photo-admin-intro>small{letter-spacing:2px;font-weight:800;color:#a45a38}
+.photo-admin-intro h1{font-size:clamp(32px,5vw,48px);line-height:1.2;color:#542b22;margin:14px 0}
+.photo-admin-intro p{color:#766d60;line-height:1.8}
+.photo-admin-tabs{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:28px 0}
+.photo-admin-tabs button{border:1px solid #d9cbb5;border-radius:30px;background:#fffaf2;color:#4e493e;padding:11px 16px;font:600 13px inherit;cursor:pointer}
+.photo-admin-tabs button.active{background:#263a32;border-color:#263a32;color:#fff}
+.photo-admin-tabs button span{display:inline-grid;place-items:center;min-width:21px;height:21px;margin-left:8px;border-radius:20px;background:#e9dfcf;color:#4e493e;font-size:11px}
+.photo-upload-box{display:flex;align-items:center;gap:20px;padding:24px;background:#fff;border:1px solid #e6dac8;border-radius:16px;box-shadow:0 10px 30px #4b341510}
+.photo-upload-icon{display:grid;place-items:center;flex:0 0 58px;height:58px;border-radius:14px;background:#e8eee5;color:#315344}
+.photo-upload-box>div:nth-child(2){flex:1}
+.photo-upload-box h2{font-size:20px;color:#542b22;margin:0 0 6px}
+.photo-upload-box p{font-size:13px;color:#857969;line-height:1.6;margin:0}
+.photo-upload-button{display:inline-flex;align-items:center;gap:9px;padding:14px 19px;white-space:nowrap;cursor:pointer}
+.photo-upload-button input,.photo-card-actions input{display:none}
+.photo-admin-message{margin:18px 0;padding:13px 17px;background:#e7f1e8;color:#315b3c;border-radius:9px;font-size:14px}
+.photo-admin-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
+.photo-admin-card{overflow:hidden;background:#fff;border:1px solid #e6dac8;border-radius:13px;box-shadow:0 8px 22px #4b34150b}
+.photo-admin-card>img{display:block;width:100%;height:205px;object-fit:cover;background:#e8e0d4}
+.photo-admin-card>div{padding:14px}
+.photo-admin-card>div>b{display:block;color:#542b22;overflow-wrap:anywhere}
+.photo-admin-card>div>small{display:block;color:#8a7e6c;margin-top:4px;font-size:11px}
+.photo-card-actions{display:flex;gap:8px;margin-top:13px}
+.photo-card-actions .outline,.photo-delete{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:37px;padding:8px 11px;border:1px solid #d7cbb8;border-radius:7px;background:#fffaf2;color:#4e493e;font-size:12px;cursor:pointer}
+.photo-delete{border-color:#e6c9c3;color:#9d382e}
+.photo-card-actions button:disabled{opacity:.5}
+.photo-empty{text-align:center;padding:55px 20px;margin-top:22px;background:#fff;border:1px dashed #d4c5ae;border-radius:14px;color:#9b8d79}
+.photo-empty h3{color:#542b22;margin:12px 0 5px}
+.photo-empty p{margin:0;color:#857969}
+.photo-admin-warning{margin-top:35px;padding:15px 18px;border-left:4px solid #c18c3d;background:#fff3dd;color:#755322;font-size:12px;line-height:1.7}
+@media(max-width:800px){.photo-admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-upload-box{flex-wrap:wrap}.photo-upload-button{width:100%;justify-content:center}}
+@media(max-width:520px){.photo-admin>main{padding:32px 5% 60px}.photo-admin-grid{grid-template-columns:1fr}.photo-admin-card>img{height:225px}.photo-admin-tabs{justify-content:flex-start;flex-wrap:nowrap;overflow:auto;padding-bottom:7px}.photo-admin-tabs button{white-space:nowrap}.photo-upload-icon{display:none}.photo-admin>header{padding-inline:5%}}
